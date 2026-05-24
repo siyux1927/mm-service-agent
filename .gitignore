@@ -1,0 +1,13 @@
+# 敏感信息
+.env
+
+# 原始数据（体积太大）
+手册/
+
+# 生成文件
+data/index/
+data/submissions/checkpoint.json
+__pycache__/
+*.pyc
+*.pkl
+.DS_Store
